@@ -1,1 +1,1 @@
-Welcome to the [PowerFarm](PowerFarm.cn) wiki!
+Welcome to the [PowerFarm](http://www.PowerFarm.cn) wiki!
